@@ -85,11 +85,11 @@ if(S.dark)document.documentElement.classList.add('dark');
 $('theme').onclick=()=>{S.dark=!S.dark;document.documentElement.classList.toggle('dark',S.dark);save()};
 function toast(m){$('toast').textContent=m;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1600)}
 
-const START=new Date(2026,11,19),DAYS=[];for(let i=1;i<=46;i+=3)DAYS.push([i,i+1,i+2].filter(x=>x<=46));
+const START=new Date(2026,11,23),DAYS=[];for(let i=1;i<=46;i+=3)DAYS.push([i,i+1,i+2].filter(x=>x<=46));
 function today(){const now=new Date();now.setHours(0,0,0,0);let d=Math.round((now-START)/864e5);const pre=d<0;d=Math.max(0,Math.min(d,DAYS.length-1));
 const done=n=>(S.st[n]||0)==3||(S.pp[n]||[]).length&&T[n-1].p.every((_,k)=>(S.pp[n]||[])[k]);
 const dd=DAYS.map(a=>a.every(done));const cur=DAYS[d],ok=cur.filter(done).length;
-$('today').innerHTML=`<div class="hd"><div><div class="kick">${pre?'Старт завтра':'План на сегодня'} · день ${d+1} из ${DAYS.length}</div><h3 class="serif">${ok==cur.length?'Норма на сегодня выполнена ✦':pre?`Завтра ${cur.length} билета, можно начать уже сейчас`:`Сегодня ${cur.length} билета: осталось ${cur.length-ok}`}</h3></div>
+$('today').innerHTML=`<div class="hd"><div><div class="kick">${pre?'Старт 23 декабря':'План на сегодня'} · день ${d+1} из ${DAYS.length}</div><h3 class="serif">${ok==cur.length?'Норма на сегодня выполнена ✦':pre?`Первые ${cur.length} билета, можно начать уже сейчас`:`Сегодня ${cur.length} билета: осталось ${cur.length-ok}`}</h3></div>
 <a class="btn" href="plan.ics" style="text-decoration:none">🔔 Напоминания в календарь</a></div>
 <div class="trow">${cur.map(n=>`<button class="ti ${done(n)?'done':''}" data-n="${n}"><b class="serif">${done(n)?'✓':n}</b><span>${T[n-1].t}</span></button>`).join('')}</div>
 <div class="dbar">${dd.map((x,k)=>`<i class="${x?'ok':k==d?'now':''}" title="День ${k+1}"></i>`).join('')}</div>`;
