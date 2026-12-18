@@ -56,6 +56,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;ma
 .quiz{background:var(--card);border-radius:22px;padding:20px;box-shadow:var(--sh);margin:26px 0 10px}.quiz h3{margin:0 0 4px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--acc)}.quiz .sc{color:var(--mute);font-size:13px;margin-bottom:14px}
 .qq{padding:14px 0;border-top:1px solid var(--line)}.qq p{margin:0 0 10px;font-weight:700;line-height:1.45}.qo{display:grid;gap:7px}.qo button{text-align:left;padding:11px 14px;border-radius:13px;background:var(--bg);border:1.5px solid transparent;line-height:1.35;font-size:15px;transition:.15s}.qo button:hover{border-color:var(--line)}
 .qo button.right{background:color-mix(in srgb,var(--ok) 18%,var(--card));border-color:var(--ok)}.qo button.wrong{background:color-mix(in srgb,var(--bad) 16%,var(--card));border-color:var(--bad)}.qo.done button{pointer-events:none}.qw{margin-top:9px;font-size:14px;color:var(--mute);line-height:1.45}
+.today{background:var(--card);border-radius:24px;padding:20px 22px;box-shadow:var(--sh);margin-bottom:22px}.today .hd{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}.today h3{margin:0;font-size:24px}.today .sub{color:var(--mute);font-size:13px;font-weight:600}
+.trow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px}.ti{text-align:left;display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:16px;background:var(--bg)}.ti b{font-size:26px;color:var(--acc);min-width:34px}.ti span{font-size:13px;font-weight:600;line-height:1.3}.ti.done{outline:2px solid var(--ok)}.ti.done b{color:var(--ok)}
+.dbar{display:flex;gap:3px;margin-top:14px}.dbar i{flex:1;height:6px;border-radius:6px;background:var(--line)}.dbar i.ok{background:var(--ok)}.dbar i.now{background:var(--acc)}
 @media(max-width:640px){.hero{grid-template-columns:1fr;text-align:center;justify-items:center}.stats,.cta{justify-content:center}.ring{width:118px;height:118px}.rate button{padding:10px 10px;font-size:12px}.body{font-size:16px}}
 </style></head><body>
 <div class="wrap">
@@ -63,6 +66,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;ma
 <section class="hero"><div class="ring"><svg width="100%" height="100%" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--line)" stroke-width="10"/><circle id="rc" cx="60" cy="60" r="52" fill="none" stroke="url(#g)" stroke-width="10" stroke-linecap="round" stroke-dasharray="327" stroke-dashoffset="327" style="transition:stroke-dashoffset .8s"/><defs><linearGradient id="g"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="var(--acc2)"/></linearGradient></defs></svg><b class="serif" id="pct">0%</b></div>
 <div><div class="serif" style="font-size:28px;font-weight:700;line-height:1.1" id="greet">Ты справишься ✦</div><div class="stats" id="stats"></div>
 <div class="cta"><button class="btn p" id="exam">🎲 Вытянуть билет</button><button class="btn" id="cont">Продолжить</button><button class="btn" id="weak">Повторить слабые</button></div></div></section>
+<section class="today" id="today"></section>
 <div class="bar"><input class="search" id="q" placeholder="Поиск по билетам: Вебер, аномия, элиты…"></div>
 <div class="bar chips" id="chips"></div>
 <div class="grid" id="grid"></div>
@@ -80,7 +84,17 @@ const lab={0:'Не начат',1:'Не знаю',2:'Почти',3:'Знаю'};
 if(S.dark)document.documentElement.classList.add('dark');
 $('theme').onclick=()=>{S.dark=!S.dark;document.documentElement.classList.toggle('dark',S.dark);save()};
 function toast(m){$('toast').textContent=m;$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1600)}
-function stats(){const c=[0,0,0,0];T.forEach(t=>c[S.st[t.n]||0]++);const p=Math.round((c[3]+c[2]*.5)/T.length*100);
+
+const START=new Date(2026,11,19),DAYS=[];for(let i=1;i<=46;i+=3)DAYS.push([i,i+1,i+2].filter(x=>x<=46));
+function today(){const now=new Date();now.setHours(0,0,0,0);let d=Math.round((now-START)/864e5);const pre=d<0;d=Math.max(0,Math.min(d,DAYS.length-1));
+const done=n=>(S.st[n]||0)==3||(S.pp[n]||[]).length&&T[n-1].p.every((_,k)=>(S.pp[n]||[])[k]);
+const dd=DAYS.map(a=>a.every(done));const cur=DAYS[d],ok=cur.filter(done).length;
+$('today').innerHTML=`<div class="hd"><div><div class="kick">${pre?'Старт завтра':'План на сегодня'} · день ${d+1} из ${DAYS.length}</div><h3 class="serif">${ok==cur.length?'Норма на сегодня выполнена ✦':pre?`Завтра ${cur.length} билета, можно начать уже сейчас`:`Сегодня ${cur.length} билета: осталось ${cur.length-ok}`}</h3></div>
+<a class="btn" href="plan.ics" style="text-decoration:none">🔔 Напоминания в календарь</a></div>
+<div class="trow">${cur.map(n=>`<button class="ti ${done(n)?'done':''}" data-n="${n}"><b class="serif">${done(n)?'✓':n}</b><span>${T[n-1].t}</span></button>`).join('')}</div>
+<div class="dbar">${dd.map((x,k)=>`<i class="${x?'ok':k==d?'now':''}" title="День ${k+1}"></i>`).join('')}</div>`;
+$('today').querySelectorAll('.ti').forEach(b=>b.onclick=()=>{examMode=false;tab='sum';part=0;open(+b.dataset.n-1)})}
+function stats(){today();const c=[0,0,0,0];T.forEach(t=>c[S.st[t.n]||0]++);const p=Math.round((c[3]+c[2]*.5)/T.length*100);
 $('pct').textContent=p+'%';$('rc').style.strokeDashoffset=327-327*p/100;
 $('stats').innerHTML=`<span class="pill s3"><i class="dot"></i>Знаю ${c[3]}</span><span class="pill s2"><i class="dot"></i>Почти ${c[2]}</span><span class="pill s1"><i class="dot"></i>Не знаю ${c[1]}</span><span class="pill"><i class="dot"></i>Не начато ${c[0]}</span>`;
 $('greet').textContent=p>=90?'Почти готова. Ты умница ✦':p>=50?'Больше половины позади ✦':p>0?'Отличный старт, продолжаем ✦':'Ты справишься ✦'}
