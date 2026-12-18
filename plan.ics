@@ -1,0 +1,318 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//sociology-tickets//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Билеты по социологии
+BEGIN:VEVENT
+UID:soc-20261219@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261219T070000Z
+DTEND:20261219T073000Z
+SUMMARY:📚 День 1/16: билеты 1–3
+DESCRIPTION:1. Дискуссии о времени возникнове
+ ния социологии\n2. Социально-экономичес
+ кие и политические предпосылки возникн
+ овения социологии\n3. Идейно-научные пре
+ дпосылки возникновения социологии\n\nОт
+ крыть тренажёр: https://moscowstruggle-cpu.github.io/sociol
+ ogy-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 1\, 2\, 3 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261220@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261220T070000Z
+DTEND:20261220T073000Z
+SUMMARY:📚 День 2/16: билеты 4–6
+DESCRIPTION:4. Формирование капиталистическо
+ го общества (общества модерна) как глав
+ ного объекта социологии\n5. Методология 
+ социального познания А. Сен-Симона\n6. Ти
+ пология обществ и концепция социальног
+ о развития А. Сен-Симона\n\nОткрыть трена
+ жёр: https://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 4\, 5\, 6 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261221@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261221T070000Z
+DTEND:20261221T073000Z
+SUMMARY:📚 День 3/16: билеты 7–9
+DESCRIPTION:7. Предмет\, метод и задачи позитив
+ ной социологии О. Конта. Классификация 
+ наук\n8. Концепция социальной статики О. 
+ Конта\n9. Концепция социальной динамики 
+ О. Конта\n\nОткрыть тренажёр: https://moscowstruggl
+ e-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 7\, 8\, 9 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261222@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261222T070000Z
+DTEND:20261222T073000Z
+SUMMARY:📚 День 4/16: билеты 10–12
+DESCRIPTION:10. Концепция синтетической филос
+ офии Г. Спенсера. Классификация наук. Ме
+ тодология социологии\n11. Концепция обще
+ ства как организма Г. Спенсера. Концепц
+ ия социальных институтов\n12. Концепция 
+ социального развития и типология общес
+ тв Г. Спенсера\n\nОткрыть тренажёр: https://mo
+ scowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 10\, 11\, 12 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261223@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261223T070000Z
+DTEND:20261223T073000Z
+SUMMARY:📚 День 5/16: билеты 13–15
+DESCRIPTION:13. Материалистическое понимание 
+ истории К. Маркса и Ф. Энгельса\n14. Теори
+ я классов и классовой борьбы К. Маркса и
+  Ф. Энгельса\n15. Теория социальной револ
+ юции К. Маркса и Ф. Энгельса\n\nОткрыть тр
+ енажёр: https://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 13\, 14\, 15 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261224@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261224T070000Z
+DTEND:20261224T073000Z
+SUMMARY:📚 День 6/16: билеты 16–18
+DESCRIPTION:16. Концепция общественных формац
+ ий К. Маркса и Ф. Энгельса\n17. Концепция к
+ апиталистического способа производств
+ а К. Маркса. Генезис капитализма\n18. Конц
+ епция отчуждения труда раннего К. Маркс
+ а\n\nОткрыть тренажёр: https://moscowstruggle-cpu.github
+ .io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 16\, 17\, 18 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261225@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261225T070000Z
+DTEND:20261225T073000Z
+SUMMARY:📚 День 7/16: билеты 19–21
+DESCRIPTION:19. Работа К. Маркса и Ф. Энгельса «
+ Манифест Коммунистической партии»\n20. «
+ Капитал» как основной научный труд К. М
+ аркса и его значение для теоретической 
+ социологии\n21. Концепция социологии как
+  науки Г. Зиммеля\n\nОткрыть тренажёр: https
+ ://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 19\, 20\, 21 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261226@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261226T070000Z
+DTEND:20261226T073000Z
+SUMMARY:📚 День 8/16: билеты 22–24
+DESCRIPTION:22. Концепция общества Г. Зиммеля\n2
+ 3. Формальная социология Г. Зиммеля. Раб
+ ота «Социальная дифференциация»\n24. Мет
+ одология социального познания М. Вебер
+ а: концепция понимающей социологии и ко
+ нцепция идеальных типов\n\nОткрыть трен
+ ажёр: https://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 22\, 23\, 24 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261227@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261227T070000Z
+DTEND:20261227T073000Z
+SUMMARY:📚 День 9/16: билеты 25–27
+DESCRIPTION:25. Работа М. Вебера «Объективност
+ ь» социально-научного и социально-поли
+ тического познания»\n26. Типы социальног
+ о действия по М. Веберу. Работа «Основны
+ е социологические понятия»\n27. Рационал
+ изация и «расколдовывание мира» в конц
+ епции М. Вебера. Типы капитализма и спец
+ ифика современного западного капитали
+ зма\n\nОткрыть тренажёр: https://moscowstruggle-cpu.gi
+ thub.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 25\, 26\, 27 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261228@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261228T070000Z
+DTEND:20261228T073000Z
+SUMMARY:📚 День 10/16: билеты 28–30
+DESCRIPTION:28. Концепция классов и сословий М.
+  Вебера\n29. Концепция легитимного госпо
+ дства М. Вебера\n30. Концепция бюрократии
+  М. Вебера\n\nОткрыть тренажёр: https://moscowstru
+ ggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 28\, 29\, 30 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261229@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261229T070000Z
+DTEND:20261229T073000Z
+SUMMARY:📚 День 11/16: билеты 31–33
+DESCRIPTION:31. Работа М. Вебера «Протестантск
+ ая этика и дух капитализма». - 1905 г\n32. «Х
+ озяйство и общество» как основной труд 
+ М. Вебера\n33. Работа М. Вебера «Политика 
+ как призвание и профессия»\n\nОткрыть тр
+ енажёр: https://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 31\, 32\, 33 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261230@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261230T070000Z
+DTEND:20261230T073000Z
+SUMMARY:📚 День 12/16: билеты 34–36
+DESCRIPTION:34. Категории общности и общества 
+ в концепции Ф. Тенниса\n35. Методология с
+ оциологии Э. Дюркгейма. Работа «Метод с
+ оциологии»\n36. Концепция социальной сол
+ идарности Э. Дюркгейма\n\nОткрыть тренаж
+ ёр: https://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 34\, 35\, 36 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20261231@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20261231T070000Z
+DTEND:20261231T073000Z
+SUMMARY:📚 День 13/16: билеты 37–39
+DESCRIPTION:37. Работа Э. Дюркгейма «О разделен
+ ии общественного труда»\n38. Работа Э. Дю
+ ркгейма «Самоубийство»: основные идеи\n
+ 39. Социология как логико-опытная наука 
+ по В. Парето\n\nОткрыть тренажёр: https://moscow
+ struggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 37\, 38\, 39 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20270101@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20270101T070000Z
+DTEND:20270101T073000Z
+SUMMARY:📚 День 14/16: билеты 40–42
+DESCRIPTION:40. Теория осадков и производных В.
+  Парето\n41. Общество как динамичная равн
+ овесная система в социологии В. Парето\n
+ 42. Концепция элит В. Парето\n\nОткрыть тр
+ енажёр: https://moscowstruggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 40\, 41\, 42 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20270102@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20270102T070000Z
+DTEND:20270102T073000Z
+SUMMARY:📚 День 15/16: билеты 43–45
+DESCRIPTION:43. Психологическое направление в 
+ европейской социологии XIX в. Теория Г. Т
+ арда\n44. Географическая школа в социоло
+ гии XIX – начала XX веков\n45. Расово-антроп
+ ологическая школа в социологии XIX – нач
+ ала XX веков\n\nОткрыть тренажёр: https://moscows
+ truggle-cpu.github.io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 43\, 44\, 45 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soc-20270103@sociology-tickets
+DTSTAMP:20261218T140000Z
+DTSTART:20270103T070000Z
+DTEND:20270103T073000Z
+SUMMARY:📚 День 16/16: билет 46
+DESCRIPTION:46. Ранняя американская социологи
+ я\n\nОткрыть тренажёр: https://moscowstruggle-cpu.github
+ .io/sociology-tickets/
+URL:https://moscowstruggle-cpu.github.io/sociology-tickets/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Сегодня билеты 46 ✦
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
